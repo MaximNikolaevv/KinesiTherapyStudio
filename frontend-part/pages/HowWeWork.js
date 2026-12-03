@@ -233,7 +233,7 @@ export async function HowWeWork(ctx) {
 
     if (!loopActive) return;
 
-    if (videoElement.readyState >= 2) {
+    if (videoElement.readyState >= 2) { // HAVE_CURRENT_DATA
 
       const result = detectPose(videoElement);
 
