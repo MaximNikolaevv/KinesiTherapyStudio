@@ -16,6 +16,19 @@ const root = document.getElementById("root");
 
 
 function UpdateCTX(ctx, next) {
+    const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    document.querySelectorAll('.main-nav__link').forEach((link) => {
+        const linkPath = new URL(link.href).pathname.replace(/\/+$/, '') || '/';
+        const isCurrent = linkPath === currentPath;
+
+        link.classList.toggle('is-current', isCurrent);
+        if (isCurrent) {
+            link.setAttribute('aria-current', 'page');
+        } else {
+            link.removeAttribute('aria-current');
+        }
+    });
+
     ctx.render = (template) => renderer(template, root);
     next()
 }
