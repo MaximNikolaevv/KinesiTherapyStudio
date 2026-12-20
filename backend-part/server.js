@@ -38,7 +38,7 @@ async function connectDB() {
     console.log("Connected to MongoDB");
 }
 
-app.use(async (req, res, next) => {
+app.use("/api", async (req, res, next) => {
     try {
         await connectDB();
         next();
