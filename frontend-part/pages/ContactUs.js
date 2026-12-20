@@ -1,7 +1,7 @@
 import { html } from "../../node_modules/lit-html/lit-html.js";
 
 let DashboardTemplate = () => html`
-    <main>
+    <div class="contact-page">
  
     <!-- ============================================
              Hero — заглавие на страницата
@@ -96,7 +96,7 @@ let DashboardTemplate = () => html`
                         </div>
                         <div>
                             <h3 class="contact-info-heading">Имейл</h3>
-                            <a href="alexxnikolaevv@abv.bg" class="contact-info-link">alexxnikolaevv@abv.bg</a>
+                            <a href="mailto:alignheal26@gmail.com" class="contact-info-link">alignheal26@gmail.com</a>
                         </div>
                     </div>
  
@@ -154,7 +154,7 @@ let DashboardTemplate = () => html`
                 </p>
             </div>
         </div>
-    </main>`;
+    </div>`;
 
 export function ContactUs(ctx) {
     ctx.render(DashboardTemplate());
