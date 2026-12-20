@@ -1,12 +1,12 @@
-import { html } from "../../node_modules/lit-html/lit-html.js";
-import page from "../../node_modules/page/page.mjs";
-import { initPoseDetector, detectPose } from "./postureDetector.js";
-import { analyzePosture } from "./AnalyzaPosture.js";
+import { html } from "../../../node_modules/lit-html/lit-html.js";
+import page from "../../../node_modules/page/page.mjs";
+import { initPoseDetector, detectPose } from "../postureDetector.js";
+import { analyzePosture } from "../AnalyzaPosture.js";
 import {
   showBadPosture,
   showGoodPosture,
   initPostureModal,
-} from "../pages/postureModal.js";
+} from "../postureModal.js";
 
 let DashboardTemplate = () =>
   html`<div class="how-we-work-page">

@@ -1,4 +1,4 @@
-import { html } from "../../node_modules/lit-html/lit-html.js";
+import { html } from "../../../node_modules/lit-html/lit-html.js";
 
 let DashboardTemplate = () => html`
     <div class="contact-page">

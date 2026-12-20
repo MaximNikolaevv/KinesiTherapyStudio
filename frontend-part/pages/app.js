@@ -1,11 +1,11 @@
 import page from '../../node_modules/page/page.mjs';
 import { render } from '../../node_modules/lit-html/lit-html.js';
-import { HomePage } from './HomePage.js';
-import { AboutUs } from './aboutUs.js';
-import { ContactUs } from './ContactUs.js';
-import { HowWeWork } from './HowWeWork.js';
-import { Feedbacks } from "./Feedbacks.js";
-import { Services } from "./services.js";
+import { HomePage } from './HomePage/HomePage.js';
+import { AboutUs } from './AboutUs/aboutUs.js';
+import { ContactUs } from './ContactUs/ContactUs.js';
+import { HowWeWork } from './HowWeWork/HowWeWork.js';
+import { Feedbacks } from "./Feedbacks/Feedbacks.js";
+import { Services } from "./Services/services.js";
 
 
 
