@@ -8,8 +8,8 @@
     background: rgba(255, 255, 255, 0.9);
     backdrop-filter: blur(14px);
     z-index: 100;
-    border-bottom: 1px solid rgba(18, 49, 38, 0.08);
-    box-shadow: 0 8px 18px rgba(18, 49, 38, 0.04);
+    border-bottom: 1px solid rgba(31, 27, 24, 0.08);
+    box-shadow: 0 8px 18px rgba(31, 27, 24, 0.04);
 }
 
 .header__container {
@@ -41,7 +41,7 @@
     justify-content: center;
     font-weight: 800;
     font-size: 1rem;
-    box-shadow: 0 10px 20px rgba(45, 125, 93, 0.22);
+    box-shadow: 0 10px 20px rgba(181, 101, 29, 0.22);
 }
 
 .brand__text {
@@ -118,7 +118,7 @@
     font-weight: 800;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    box-shadow: 0 10px 22px rgba(45, 125, 93, 0.18);
+    box-shadow: 0 10px 22px rgba(181, 101, 29, 0.18);
 }
 
 .header__cta:hover {
@@ -208,11 +208,11 @@
         width: min(260px, 80vw);
         height: 100vh;
         background: rgba(255, 255, 255, 0.98);
-        box-shadow: -12px 0 32px rgba(18, 49, 38, 0.14);
+        box-shadow: -12px 0 32px rgba(31, 27, 24, 0.14);
         transition: right 0.35s ease;
         z-index: 150;
         overflow-y: auto;
-        border-left: 1px solid rgba(18, 49, 38, 0.06);
+        border-left: 1px solid rgba(31, 27, 24, 0.06);
         justify-content: flex-start;
         padding-top: 90px;
     }
@@ -235,7 +235,7 @@
         opacity: 0;
         transform: translateX(18px);
         transition: opacity 0.3s ease, transform 0.3s ease;
-        border-bottom: 1px solid rgba(18, 49, 38, 0.06);
+        border-bottom: 1px solid rgba(31, 27, 24, 0.06);
     }
 
     .main-nav.is-open .main-nav__list li {

@@ -3,7 +3,7 @@
    ============================================ */
 .uslugi-section {
     padding: 110px 32px 96px;
-    background: linear-gradient(180deg, rgba(237, 244, 238, 0.5) 0%, rgba(244, 247, 242, 1) 100%);
+    background: linear-gradient(180deg, rgba(244, 235, 227, 0.5) 0%, rgba(250, 247, 244, 1) 100%);
 }
 
 .uslugi-header {
@@ -57,12 +57,12 @@
     border-radius: 22px;
     overflow: hidden;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
-    box-shadow: 0 16px 35px rgba(18, 49, 38, 0.05);
+    box-shadow: 0 16px 35px rgba(31, 27, 24, 0.05);
 }
 
 .uslugi-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 20px 45px rgba(18, 49, 38, 0.1);
+    box-shadow: 0 20px 45px rgba(31, 27, 24, 0.1);
 }
 
 .uslugi-card-image {
@@ -145,7 +145,7 @@
     text-decoration: none;
     padding: 8px 10px;
     border-radius: 999px;
-    background: rgba(45, 125, 93, 0.06);
+    background: rgba(181, 101, 29, 0.06);
     transition: color 0.2s ease, background 0.2s ease, transform 0.2s ease;
 }
 
@@ -157,7 +157,7 @@
 
 .uslugi-card-link:hover {
     color: var(--color-accent-dark);
-    background: rgba(45, 125, 93, 0.1);
+    background: rgba(181, 101, 29, 0.1);
     transform: translateY(-1px);
 }
 

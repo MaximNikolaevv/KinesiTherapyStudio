@@ -1,10 +1,14 @@
-:root {
-    --color-bg: #FFFFFF;
+.how-we-work-page {
+    --color-bg: #FAF7F4;
+    --color-bg-soft: #f4ebe3;
+    --color-surface: #ffffff;
     --color-ink: #1F1B18;
     --color-ink-soft: #5C5450;
     --color-accent: #B5651D;
     --color-accent-dark: #8F4E15;
     --color-line: rgba(31, 27, 24, 0.1);
+
+    --shadow-soft: 0 18px 45px rgba(31, 27, 24, 0.08);
 
     --font-display: "Fraunces", serif;
     --font-body: "Inter", sans-serif;
@@ -12,29 +16,15 @@
     --max-width: 1200px;
 }
 
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    padding: 0;
-    font-family: var(--font-body);
-    color: var(--color-ink);
-    background: var(--color-bg);
-}
-
-a {
+.how-we-work-page a {
     color: var(--color-accent);
     text-decoration: none;
 }
 
-
-
 /* ============================================
    Buttons
    ============================================ */
-.button {
+.how-we-work-page .button {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -49,27 +39,27 @@ a {
     text-decoration: none;
 }
 
-.button--primary {
+.how-we-work-page .button--primary {
     background: var(--color-accent);
     color: #ffffff;
 }
 
-.button--primary:hover {
+.how-we-work-page .button--primary:hover {
     background: var(--color-accent-dark);
     text-decoration: none;
 }
 
-.button--primary:active {
+.how-we-work-page .button--primary:active {
     transform: scale(0.97);
 }
 
-.button--primary:disabled {
+.how-we-work-page .button--primary:disabled {
     background: #C9BEB3;
     cursor: not-allowed;
 }
 
-a:focus-visible,
-button:focus-visible {
+.how-we-work-page a:focus-visible,
+.how-we-work-page button:focus-visible {
     outline: 2px solid var(--color-accent);
     outline-offset: 3px;
 }
@@ -79,7 +69,7 @@ button:focus-visible {
    ============================================ */
 .process-section {
     padding: 100px 32px;
-    background: var(--color-bg);
+    background: var(--color-surface);
 }
 
 .process-inner {
@@ -180,17 +170,18 @@ button:focus-visible {
    Проверка на стойката
    ============================================ */
 .posture-section {
-    padding: 90px 32px 110px;
+    padding: 96px 32px 104px;
     background: #FAF7F4;
     border-top: 1px solid var(--color-line);
 }
 
 .posture-inner {
-    max-width: var(--max-width);
+    max-width: 1100px;
     margin: 0 auto;
 }
 
 .posture-eyebrow {
+    font-family: var(--font-body);
     font-size: 0.85rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -201,35 +192,38 @@ button:focus-visible {
 
 .posture-title {
     font-family: var(--font-display, "Fraunces", serif);
-    font-size: clamp(1.7rem, 3vw, 2.3rem);
-    font-weight: 500;
+    font-size: clamp(1.85rem, 3vw, 2.4rem);
+    font-weight: 600;
     color: var(--color-ink);
     margin: 0 0 16px;
     max-width: 640px;
+    line-height: 1.15;
 }
 
 .posture-intro {
     font-size: 1rem;
     line-height: 1.7;
     color: var(--color-ink-soft);
-    max-width: 620px;
-    margin: 0 0 48px;
+    max-width: 760px;
+    margin: 0 0 36px;
 }
 
 .posture-demo {
-    display: flex;
-    gap: 40px;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.8fr);
+    gap: 28px;
+    align-items: stretch;
 }
 
 /* Видео рамка */
 .posture-video-frame {
     position: relative;
-    flex: 1.3;
     aspect-ratio: 4 / 3;
-    background: #1F1B18;
-    border-radius: 20px;
+    background: #000000;
+    border: 1px solid var(--color-line);
+    border-radius: 24px;
     overflow: hidden;
+    box-shadow: var(--shadow-soft);
 }
 
 .posture-video-frame video {
@@ -239,16 +233,22 @@ button:focus-visible {
     height: 100%;
     display: block;
     object-fit: cover;
-    background: #1F1B18;
+    background: #000000;
     transform: scaleX(-1);
 }
 
 /* Панел вдясно */
 .posture-panel {
-    flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 32px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: 24px;
+    box-shadow: var(--shadow-soft);
 }
 
 .posture-status {
@@ -257,7 +257,10 @@ button:focus-visible {
     gap: 10px;
     font-size: 0.92rem;
     font-weight: 600;
-    color: var(--color-ink-soft);
+    color: var(--color-ink);
+    padding: 10px 14px;
+    background: var(--color-bg-soft);
+    border-radius: 999px;
 }
 
 .posture-status-dot {
@@ -269,12 +272,13 @@ button:focus-visible {
 }
 
 .posture-status.is-live .posture-status-dot {
-    background: #4A8F5C;
-    box-shadow: 0 0 0 4px rgba(74, 143, 92, 0.15);
+    background: var(--color-accent);
+    box-shadow: 0 0 0 4px rgba(181, 101, 29, 0.15);
 }
 
 .posture-status.is-live {
-    color: #2F5B3A;
+    color: var(--color-accent-dark);
+    background: rgba(181, 101, 29, 0.1);
 }
 
 .posture-checklist {
@@ -306,8 +310,8 @@ button:focus-visible {
 }
 
 .posture-checklist li.is-ok::before {
-    border-color: #4A8F5C;
-    background: #4A8F5C;
+    border-color: var(--color-accent);
+    background: var(--color-accent);
 }
 
 .posture-checklist li.is-warning::before {
@@ -322,8 +326,14 @@ button:focus-visible {
 .posture-disclaimer {
     font-size: 0.82rem;
     line-height: 1.6;
-    color: #8A8580;
+    color: var(--color-ink-soft);
     margin: 0;
+}
+
+.posture-disclaimer a {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 
@@ -334,7 +344,7 @@ button:focus-visible {
 @media (max-width: 860px) {
 
     .posture-demo {
-        flex-direction: column;
+        grid-template-columns: 1fr;
     }
 
     .posture-video-frame {
@@ -344,6 +354,7 @@ button:focus-visible {
 
     .posture-panel {
         width: 100%;
+        padding: 28px;
     }
 }
 
@@ -407,7 +418,7 @@ button:focus-visible {
     border-radius: 20px;
     padding: 40px 32px 32px;
     text-align: center;
-    box-shadow: 0 20px 60px rgba(31, 27, 24, 0.25);
+    box-shadow: 0 20px 60px rgba(31, 27, 24, 0.2);
     transform: scale(0.92) translateY(10px);
     transition: transform 0.25s ease;
 }
@@ -424,7 +435,7 @@ button:focus-visible {
     height: 32px;
     border-radius: 50%;
     border: none;
-    background: #F6F4EF;
+    background: var(--color-bg-soft);
     color: var(--color-ink-soft);
     font-size: 1.2rem;
     line-height: 1;
@@ -453,12 +464,12 @@ button:focus-visible {
 
 /* Добро състояние — зелено */
 .posture-modal-box.is-good .posture-modal-icon {
-    background: rgba(74, 143, 92, 0.12);
-    color: #4A8F5C;
+    background: rgba(181, 101, 29, 0.12);
+    color: var(--color-accent);
 }
 
 .posture-modal-box.is-good .posture-modal-title {
-    color: #2F5B3A;
+    color: var(--color-accent-dark);
 }
 
 /* Лошо състояние — акцентно оранжево-кафяво (внимание, не тревога) */
@@ -542,6 +553,10 @@ button:focus-visible {
 
     .posture-start-btn {
         width: 100%;
+    }
+
+    .posture-panel {
+        padding: 24px 20px;
     }
 
     .posture-camera-hint {

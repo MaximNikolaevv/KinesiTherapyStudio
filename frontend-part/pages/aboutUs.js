@@ -89,9 +89,9 @@ let DashboardTemplate = () => html`
                 </p>
             </article>
 
-            <main class="about-3d">
+            <div class="about-3d">
             <div id="threeDContainer"></div>
-            </main>
+            </div>
             <div id="muscleInfo" class="muscle-info"></div>
             
             </section>
