@@ -195,28 +195,33 @@ export function ContactUs(ctx) {
         }
     }
 
-    function sendEmail() {
-        let params = {
-            name: document.getElementById("name").value,
-            phone: document.getElementById("phone").value,
-            email: document.getElementById("email").value,
-            massageType: document.getElementById("massageType").value,
-            date: document.getElementById("date").value,
-            message: document.getElementById("message").value
-        };
+        async function sendEmail() {
+    const params = {
+        name: document.getElementById("name").value,
+        phone: document.getElementById("phone").value,
+        email: document.getElementById("email").value,
+        massageType: document.getElementById("massageType").value,
+        date: document.getElementById("date").value,
+        message: document.getElementById("message").value
+    };
 
-        emailjs.send("service_lfwqigc", "template_4b82nol", params)
-            .then(() => {
-                // 2. Auto-reply към клиента (нов Template ID тук)
-                emailjs.send("service_lfwqigc", "template_8ffxqvd", params);
-            })
-            .then(() => {
-                successModal.classList.add("is-open");
-                document.getElementById("contactForm").reset();
-            })
-            .catch((error) => {
-                console.error("Грешка при изпращане:", error);
-                alert("Възникна грешка при изпращането. Моля, опитайте отново.");
-            });
+    try {
+        // Critical step: the request to the studio. If this fails, the user must retry.
+        await emailjs.send("service_lfwqigc", "template_4b82nol", params);
+    } catch (error) {
+        console.error("Failed to send request to the studio:", error);
+        alert("Възникна грешка при изпращането. Моля, опитайте отново.");
+        return; // stop here, do not show the success modal
     }
+
+    // Best-effort step: the auto-reply must not affect the user's result
+    try {
+        await emailjs.send("service_lfwqigc", "template_8ffxqvd", params);
+    } catch (error) {
+        console.error("Auto-reply failed (request was still delivered):", error);
+    }
+
+    successModal.classList.add("is-open");
+    document.getElementById("contactForm").reset();
+}
 }
